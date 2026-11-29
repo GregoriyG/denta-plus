@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Стоматология</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lobster|PT+Sans:400,700|Comfortaa&subset=cyrillic">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/js/bootstrap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment-with-locales.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.21/lodash.min.js"></script>
+<style>
+body{background:#c9c9c9 linear-gradient(#e6e6e6,#9a9a9a) fixed;font:12px Verdana,Arial,sans-serif;color:#777;margin:0;padding:10px 0}
+#wrap{width:960px;margin:0 auto;background:#f4f4f4;border:3px double #3a6ea5}
+#top{background:#3a6ea5;color:#ffef00;padding:8px 12px;font:34px Lobster,cursive;text-shadow:2px 2px 0 #c00}
+#top small{font:12px Verdana;color:#fff;display:block;text-shadow:none}
+#banner img{width:960px;height:150px;display:block}
+.mq{background:#ff0;color:#d00;font-weight:bold;font-size:14px;padding:3px}
+td{vertical-align:top}
+#menu{width:190px;background:#dfe8f3;padding:8px;border-right:1px dashed #3a6ea5}
+#menu a{display:block;color:#3a6ea5;padding:4px 0;text-decoration:underline;font-size:12px}
+#cont{padding:10px 14px}
+h1{font:22px 'Comfortaa';color:#3a6ea5;margin:6px 0 10px}
+h2{font:bold 15px 'PT Sans';color:#c00;margin:14px 0 6px}
+.th img{border:2px solid #999;margin:3px;padding:2px;background:#fff}
+.price td{border:1px solid #bbb;padding:3px 6px;font-size:11px;color:#888}
+.blink{color:red;font-weight:bold}
+#foot{background:#3a6ea5;color:#cfd9e6;font-size:10px;padding:6px 12px}
+.cnt{display:inline-block;background:#000;color:#0f0;font:11px monospace;padding:1px 4px}
+</style>
+</head>
+<body>
+<div id="wrap">
+<div id="top"><i class="fa fa-medkit"></i> Стоматология "Дента-Плюс" <small>Тел: 8 (XXX) XXX-XX-XX &nbsp; Режим работы: пн-пт 9-20, сб 10-15, вс выходной</small></div>
+<div id="banner"><img src="img/hero.png"></div>
+<marquee class="mq">!!! АКЦИЯ !!! Скидка 10% на профессиональную чистку зубов до конца месяца !!! Звоните !!!</marquee>
+<table width="100%" cellpadding="0" cellspacing="0"><tr>
+<td id="menu">
+<a href="#">» Главная</a><a href="#">» О клинике</a><a href="#">» Услуги и цены</a><a href="#">» Лечение кариеса</a><a href="#">» Имплантация</a><a href="#">» Протезирование</a><a href="#">» Отбеливание</a><a href="#">» Детская стоматология</a><a href="#">» Наши врачи</a><a href="#">» Фотогалерея</a><a href="#">» Отзывы</a><a href="#">» Контакты</a>
+<br><div class="blink" id="bl">ЗАПИСЬ ПО ТЕЛЕФОНУ!</div>
+<br><img src="img/doctor_full.png" width="170" height="120">
+</td>
+<td id="cont">
+<h1>Добро пожаловать на сайт нашей стоматологической клиники!</h1>
+<p>Наша клиника оказывает полный спектр стоматологических услуг для взрослых и детей. У нас работают опытные врачи, используются современные материалы и оборудование. Мы работаем с 2009 года. Приходите, будем рады вас видеть!</p>
+<div class="th"><img src="img/hero_full.png" width="140" height="110"><img src="img/lobby_full.png" width="140" height="110"><img src="img/smile_full.png" width="140" height="110"><img src="img/doctor_full.png" width="140" height="110"></div>
+<h2>Наши услуги:</h2>
+<table class="price">
+<tr><td>Консультация стоматолога</td><td>500 руб.</td></tr>
+<tr><td>Лечение кариеса (пломба светового отверждения)</td><td>от 2500 руб.</td></tr>
+<tr><td>Профессиональная гигиена</td><td>3000 руб.</td></tr>
+<tr><td>Удаление зуба</td><td>от 1500 руб.</td></tr>
+<tr><td>Имплантация (под ключ)</td><td>от 35000 руб.</td></tr>
+<tr><td>Металлокерамическая коронка</td><td>8000 руб.</td></tr>
+</table>
+<h2>Почему выбирают нас?</h2>
+<ul><li>Опытные врачи</li><li>Доступные цены</li><li>Удобное расположение</li><li>Работаем в субботу</li></ul>
+<p>Дата: <span id="dt"></span></p>
+</td></tr></table>
+<div id="foot">© 2011-2026 Стоматология "Дента-Плюс". Все права защищены. &nbsp; <span class="cnt">017342</span> &nbsp; Демонстрационный сайт</div>
+</div>
+<script>
+$(function(){ moment.locale('ru'); $('#dt').text(moment().format('LLLL'));
+  setInterval(function(){ $('#bl').toggle(); }, 600); $('.th img').tooltip(); });
+</script>
+</body>
+</html>

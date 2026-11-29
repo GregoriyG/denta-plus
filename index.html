@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дента Плюс — стоматология для всей семьи</title>
+<meta name="description" content="Стоматология «Дента Плюс»: лечение без боли, имплантация, гигиена и отбеливание. Онлайн-запись, понятные цены, работаем в субботу.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="img/hero-1400.webp" imagesrcset="img/hero-800.webp 800w, img/hero-1400.webp 1400w" imagesizes="(max-width:760px) 100vw, 56vw" fetchpriority="high">
+<link rel="preload" href="fonts/golos-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Golos;font-weight:400 700;font-display:swap;src:url(fonts/golos-cyrillic.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Golos;font-weight:400 700;font-display:swap;src:url(fonts/golos-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+20BD}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1d2621;--mute:#56625b;--sage:#5f8370;--sage2:#e8efe9;--oak:#b98f5f;--bg:#fbfaf7}
+html{background:var(--bg);color:var(--ink);font:400 17px/1.55 Golos,system-ui,sans-serif;scroll-behavior:smooth}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+header{position:sticky;top:0;z-index:5;background:#fbfaf7e8;backdrop-filter:blur(12px);border-bottom:1px solid #1d262112}
+.hd{display:flex;align-items:center;gap:36px;height:74px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--sage);display:grid;place-items:center}
+nav{display:flex;gap:28px;color:var(--mute);font-size:15px;flex:1}
+.tel{font-weight:600;font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 24px;border-radius:14px;background:var(--sage);color:#fff;font-weight:600;font-size:15px}
+.btn.l{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px #1d26212a}
+.hero{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:center;padding:56px 0 72px}
+.tag{display:inline-flex;gap:8px;align-items:center;padding:7px 14px;border-radius:30px;background:var(--sage2);color:var(--sage);font-size:14px;font-weight:600}
+h1{font-size:56px;line-height:1.06;letter-spacing:-.025em;font-weight:700;margin:22px 0 20px}
+h1 span{color:var(--sage)}
+.lead{font-size:19px;color:var(--mute);max-width:470px}
+.cta{display:flex;gap:12px;margin:32px 0 40px}
+.facts{display:flex;gap:36px}
+.facts b{display:block;font-size:28px;letter-spacing:-.02em}
+.facts span{font-size:14px;color:var(--mute)}
+.ph{border-radius:28px;overflow:hidden;position:relative;aspect-ratio:1400/781;background:var(--sage2)}
+.hero .ph{aspect-ratio:1/1.02}
+.ph img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;left:22px;bottom:22px;background:#fff;border-radius:18px;padding:14px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 12px 30px #1d262118}
+.badge b{font-size:22px}
+.badge span{font-size:13px;color:var(--mute);line-height:1.3}
+section{padding:72px 0}
+h2{font-size:40px;letter-spacing:-.02em;line-height:1.1;margin-bottom:12px}
+.sub{color:var(--mute);margin-bottom:36px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:#fff;border-radius:22px;padding:26px;box-shadow:inset 0 0 0 1px #1d262110}
+.svc h3{font-size:20px;margin:16px 0 6px}
+.svc p{color:var(--mute);font-size:15px}
+.svc .pr{margin-top:18px;font-weight:600;color:var(--sage)}
+.ic{width:46px;height:46px;border-radius:14px;background:var(--sage2);display:grid;place-items:center}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.duo .ph{aspect-ratio:auto}
+blockquote{font-size:24px;line-height:1.4;letter-spacing:-.01em;margin:18px 0 22px}
+.who b{display:block}
+.who span{color:var(--mute);font-size:15px}
+.rev{background:var(--sage2);border-radius:32px;padding:48px;display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.stars{color:var(--oak);font-size:22px;letter-spacing:3px}
+.end{text-align:center;padding:96px 0}
+.end h2{font-size:48px;max-width:760px;margin:0 auto 14px}
+.end p{color:var(--mute);margin-bottom:30px}
+footer{border-top:1px solid #1d262114;padding:28px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between}
+@media (max-width:760px){
+  .wrap{padding:0 20px}nav,.tel{display:none}.hd{gap:12px;justify-content:space-between}
+  .hero,.duo,.rev{grid-template-columns:1fr;gap:32px}.hero{padding:28px 0 40px}h1{font-size:38px}
+  .grid{grid-template-columns:1fr}.rev{padding:28px}h2{font-size:30px}.end h2{font-size:32px}.facts{gap:22px}
+  footer .wrap{flex-direction:column;gap:6px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap hd">
+  <a class="logo" href="#top"><i><svg width="18" height="18" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 10c6-3 9 1 12 1s6-4 12-1c6 3 5 14 2 22-2 6-2 20-6 20s-3-14-8-14-4 14-8 14-4-14-6-20c-3-8-4-19 2-22z" fill="#fff"/></svg></i>Дента Плюс</a>
+  <nav aria-label="Разделы"><a href="#uslugi">Услуги</a><a href="#vrachi">Врачи</a><a href="#otzyvy">Отзывы</a><a href="#zapis">Контакты</a></nav>
+  <a class="tel" href="#zapis">Пн–Сб 9:00–20:00</a>
+  <a class="btn" href="#zapis">Записаться</a>
+</div></header>
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <div class="tag">● Принимаем сегодня</div>
+      <h1>Лечим зубы <span>бережно</span> и&nbsp;объясняем каждый шаг</h1>
+      <p class="lead">Семейная стоматология: от первой пломбы ребёнку до имплантации под ключ. Цена лечения — до начала работы.</p>
+      <div class="cta"><a class="btn" href="#zapis">Записаться онлайн</a><a class="btn l" href="#uslugi">Услуги и цены</a></div>
+      <div class="facts"><div><b>15 лет</b><span>принимаем пациентов</span></div><div><b>4,9</b><span>средняя оценка</span></div><div><b>0 ₽</b><span>первая консультация</span></div></div>
+    </div>
+    <div class="ph">
+      <img src="img/hero-1400.webp" srcset="img/hero-800.webp 800w, img/hero-1400.webp 1400w" sizes="(max-width:760px) 100vw, 56vw" width="1400" height="781" alt="Светлый лечебный кабинет клиники «Дента Плюс»" fetchpriority="high">
+      <div class="badge"><b>4,9</b><span>оценка пациентов<br>по отзывам</span></div>
+    </div>
+  </div>
+  <section id="uslugi"><div class="wrap">
+    <h2>Услуги и цены</h2>
+    <p class="sub">Итоговую цену врач называет после осмотра — до начала лечения.</p>
+    <div class="grid">
+      <div class="svc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="#5f8370" stroke-width="2"/></svg></div><h3>Лечение кариеса</h3><p>Под микроскопом и с анестезией — без боли</p><div class="pr">от 2 900 ₽</div></div>
+      <div class="svc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14" stroke="#5f8370" stroke-width="2"/></svg></div><h3>Имплантация</h3><p>Под ключ, с 3D-планированием</p><div class="pr">от 39 900 ₽</div></div>
+      <div class="svc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16l6-6 4 4 6-6" fill="none" stroke="#5f8370" stroke-width="2"/></svg></div><h3>Гигиена</h3><p>Чистка Air Flow и полировка за 1 час</p><div class="pr">3 500 ₽</div></div>
+      <div class="svc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="#5f8370" stroke-width="2"/></svg></div><h3>Коронки</h3><p>Цирконий и керамика, подбор по цвету</p><div class="pr">от 18 000 ₽</div></div>
+      <div class="svc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l2.5 5 5.5.8-4 3.9 1 5.5L12 16.6 7 19.2l1-5.5-4-3.9 5.5-.8z" fill="none" stroke="#5f8370" stroke-width="2"/></svg></div><h3>Отбеливание</h3><p>Безопасно для эмали, результат за визит</p><div class="pr">от 12 000 ₽</div></div>
+      <div class="svc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="4" fill="none" stroke="#5f8370" stroke-width="2"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6" fill="none" stroke="#5f8370" stroke-width="2"/></svg></div><h3>Детский приём</h3><p>Игровой кабинет и спокойные врачи</p><div class="pr">от 1 900 ₽</div></div>
+    </div>
+  </div></section>
+  <section id="vrachi"><div class="wrap duo">
+    <div class="ph"><img src="img/doctor-800.webp" srcset="img/doctor-480.webp 480w, img/doctor-800.webp 800w" sizes="(max-width:760px) 100vw, 50vw" width="800" height="1071" alt="Главный врач клиники в кабинете" loading="lazy" decoding="async"></div>
+    <div>
+      <div class="tag">Наши врачи</div>
+      <blockquote>«Пациент должен понимать, что и зачем мы делаем. Поэтому перед лечением я показываю снимок и объясняю варианты»</blockquote>
+      <div class="who"><b>Анна Сергеевна</b><span>главный врач, стоматолог-терапевт, стаж 14 лет</span></div>
+    </div>
+  </div></section>
+  <section id="otzyvy"><div class="wrap">
+    <div class="rev">
+      <div class="ph" style="aspect-ratio:900/672"><img src="img/smile-900.webp" srcset="img/smile-560.webp 560w, img/smile-900.webp 900w" sizes="(max-width:760px) 100vw, 45vw" width="900" height="672" alt="Довольная пациентка после лечения" loading="lazy" decoding="async"></div>
+      <div>
+        <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+        <blockquote>«Боялась стоматологов с детства. Здесь впервые лечилась спокойно: всё объяснили, ничего не болело»</blockquote>
+        <div class="who"><b>Марина</b><span>пациентка с 2023 года</span></div>
+      </div>
+    </div>
+  </div></section>
+  <section class="end" id="zapis"><div class="wrap">
+    <h2>Первая консультация — бесплатно</h2>
+    <p>Осмотр, снимок и план лечения с ценой. Запишитесь — перезвоним за 10 минут.</p>
+    <a class="btn" href="#top">Записаться онлайн</a>
+    <div class="ph" style="margin-top:56px;aspect-ratio:1400/781"><img src="img/lobby-1400.webp" srcset="img/lobby-800.webp 800w, img/lobby-1400.webp 1400w" sizes="(max-width:1240px) 100vw, 1160px" width="1400" height="781" alt="Ресепшн и зона ожидания клиники" loading="lazy" decoding="async"></div>
+  </div></section>
+</main>
+<footer><div class="wrap"><span>© Дента Плюс, стоматология</span><span>Демонстрационный сайт</span></div></footer>
+</body>
+</html>
